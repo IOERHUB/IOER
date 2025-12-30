@@ -365,7 +365,7 @@ local Button = Troll:CreateButton({
 local Button = Troll:CreateButton({
    Name = "Noclip Tool",
    Callback = function()
-   loadstring(game:HttpGet("https://pastebin.com/raw/MAPmngj0"))()
+   loadstring(game:HttpGet("https://raw.githubusercontent.com/IOERHUB/Noclip/refs/heads/main/Testing"))()
    end,
 })
 
