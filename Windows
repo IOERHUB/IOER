@@ -362,6 +362,13 @@ local Button = Troll:CreateButton({
    end,
 })
 
+local Button = Troll:CreateButton({
+   Name = "Noclip Tool",
+   Callback = function()
+   loadstring(game:HttpGet("https://pastebin.com/raw/MAPmngj0"))()
+   end,
+})
+
 local MainSection = Troll:CreateSection("Main RE-Scripts")
 local Button = Troll:CreateButton({
    Name = "Tool Giver",
